@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — Unreleased candidate
+## 0.1.0 — 2026-12-14 (initial developer preview)
 
 - Configuration initialization and explicit selected-file SHA-256 snapshots.
 - Check and report commands with modification, missing-file and configuration drift detection.

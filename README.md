@@ -2,7 +2,7 @@
 
 A small, local-first command-line tool for checking whether explicitly selected project files still match a recorded baseline during human or AI-assisted development.
 
-**Status:** early-stage developer preview, prepared for an initial release. No external adoption or ongoing maintenance history is claimed. 
+**Status:** early-stage developer preview ([v0.1.0](https://github.com/abdanmadani/selected-file-baseline/releases/tag/v0.1.0), 14 December 2026). Feedback and real-world workflow evaluation are welcome.
 
 ## Why this exists
 
