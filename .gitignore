@@ -1,0 +1,6 @@
+node_modules/
+*.tgz
+.env
+.env.*
+.selected-file-baseline-baseline.json
+.selected-file-baseline-baseline.json.*.tmp

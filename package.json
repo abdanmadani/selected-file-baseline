@@ -1,0 +1,12 @@
+{
+  "name": "selected-file-baseline",
+  "version": "0.1.0",
+  "description": "Local selected-file baseline verification for project continuity",
+  "type": "module",
+  "private": true,
+  "bin": {"selected-file-baseline": "src/cli.js"},
+  "engines": {"node": ">=22"},
+  "scripts": {"build": "node --check src/cli.js && node --check src/core.js", "test": "node --test"},
+  "files": ["src", "README.md", "CHANGELOG.md", "LICENSE"],
+  "license": "MIT"
+}
